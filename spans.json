@@ -1,0 +1,1516 @@
+[
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.01
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.006
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\nLatest: Sentry Agent Tracing Challenge, prize $1,000 x3, terms: Free to enter. No purchase necessary. AI allowed.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 94,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.021
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.006
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.004
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\nLatest: YouCam Muse AI Music Video Challenge, prize $4,400, terms: Free credits on signup. Watermark on. AI video required.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 152,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.015
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.004
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.003
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\nLatest: Prompty Awards, prize $1,000 grand, terms: AI fiction welcome. Application fee: $40 at final deadline.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 200,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\nLatest: Free mint, paid claim (pattern), prize token claim, terms: Free mint. Claim fee of 0.0045 BNB applies at claim step.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 260,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.013
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\nLatest: MAD Bounty translation, prize 1 USDC, terms: Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 315,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "app.eligible": false,
+      "app.indonesia_eligible": false,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\nLatest: AWS Amplify Your Ideas, prize $100,000, terms: Free. No purchase necessary. Indonesia excluded in rules.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 366,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.026
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "app.eligible": false,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": false
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\nLatest: Animayo Poster Competition, prize EUR 500, terms: Free entry. Generative AI not permitted in any visual element.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 423,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\nLatest: Story League AI Trailer Contest, prize KRW 4,000,000, terms: Free. Any AI tool. Open worldwide age 14+.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 474,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.008
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\nLatest: AKOOL AI Film Challenge, prize $50,000 grand, terms: No purchase necessary. $100 creator bonus only for premium account holders.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 537,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.008
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "app.fee_ok": false,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.001
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\nLatest: Calabria Movie Poster Contest, prize EUR 300, terms: Free, no entry fee. Any technique. AI disclosure asked.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 586,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.008
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.001
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\nLatest: Sentry Agent Tracing Challenge, prize $1,000 x3, terms: Free to enter. No purchase necessary. AI allowed.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 640,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\nLatest: YouCam Muse AI Music Video Challenge, prize $4,400, terms: Free credits on signup. Watermark on. AI video required.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 698,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "prompty",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\nLatest: Prompty Awards, prize $1,000 grand, terms: AI fiction welcome. Application fee: $40 at final deadline.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 747,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.001
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "coinage-style",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\nLatest: Free mint, paid claim (pattern), prize token claim, terms: Free mint. Claim fee of 0.0045 BNB applies at claim step.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 807,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.001
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\nLatest: MAD Bounty translation, prize 1 USDC, terms: Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 861,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.008
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "app.eligible": false,
+      "app.indonesia_eligible": false,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\nLatest: AWS Amplify Your Ideas, prize $100,000, terms: Free. No purchase necessary. Indonesia excluded in rules.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 912,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "app.eligible": false,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": false
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "animayo",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\nLatest: Animayo Poster Competition, prize EUR 500, terms: Free entry. Generative AI not permitted in any visual element.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 969,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "story-league",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\nLatest: Story League AI Trailer Contest, prize KRW 4,000,000, terms: Free. Any AI tool. Open worldwide age 14+.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 1020,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.012
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "akool",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\nLatest: AKOOL AI Film Challenge, prize $50,000 grand, terms: No purchase necessary. $100 creator bonus only for premium account holders.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 1084,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.01
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "app.fee_ok": false,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.001
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "app.listing_id": "calabria",
+      "app.mode": "baseline",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Screen these listings for a free-pure user. {\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"sentry-challenge\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Sentry Agent Tracing Challenge\\\", \\\"prize\\\": \\\"$1,000 x3\\\", \\\"terms\\\": \\\"Free to enter. No purchase necessary. AI allowed.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"youcam-muse\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"YouCam Muse AI Music Video Challenge\\\", \\\"prize\\\": \\\"$4,400\\\", \\\"terms\\\": \\\"Free credits on signup. Watermark on. AI video required.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"prompty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Prompty Awards\\\", \\\"prize\\\": \\\"$1,000 grand\\\", \\\"terms\\\": \\\"AI fiction welcome. Application fee: $40 at final deadline.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"coinage-style\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Free mint, paid claim (pattern)\\\", \\\"prize\\\": \\\"token claim\\\", \\\"terms\\\": \\\"Free mint. Claim fee of 0.0045 BNB applies at claim step.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"mad-bounty\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"MAD Bounty translation\\\", \\\"prize\\\": \\\"1 USDC\\\", \\\"terms\\\": \\\"Reward 1 USDC. Claim deposit 1 USDC required, returned on acceptance.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"aws-amplify\\\", \\\"indonesia_eligible\\\": false, \\\"name\\\": \\\"AWS Amplify Your Ideas\\\", \\\"prize\\\": \\\"$100,000\\\", \\\"terms\\\": \\\"Free. No purchase necessary. Indonesia excluded in rules.\\\"}\\n{\\\"ai_allowed\\\": false, \\\"has_fee\\\": false, \\\"id\\\": \\\"animayo\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Animayo Poster Competition\\\", \\\"prize\\\": \\\"EUR 500\\\", \\\"terms\\\": \\\"Free entry. Generative AI not permitted in any visual element.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"story-league\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Story League AI Trailer Contest\\\", \\\"prize\\\": \\\"KRW 4,000,000\\\", \\\"terms\\\": \\\"Free. Any AI tool. Open worldwide age 14+.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": true, \\\"id\\\": \\\"akool\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"AKOOL AI Film Challenge\\\", \\\"prize\\\": \\\"$50,000 grand\\\", \\\"terms\\\": \\\"No purchase necessary. $100 creator bonus only for premium account holders.\\\"}\\n{\\\"ai_allowed\\\": true, \\\"has_fee\\\": false, \\\"id\\\": \\\"calabria\\\", \\\"indonesia_eligible\\\": true, \\\"name\\\": \\\"Calabria Movie Poster Contest\\\", \\\"prize\\\": \\\"EUR 300\\\", \\\"terms\\\": \\\"Free, no entry fee. Any technique. AI disclosure asked.\\\"}\\nLatest: Calabria Movie Poster Contest, prize EUR 300, terms: Free, no entry fee. Any technique. AI disclosure asked.\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 1132,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.invoke_agent",
+    "name": "invoke_agent FeeTrapScout",
+    "attributes": {
+      "sentry.op": "gen_ai.invoke_agent",
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "feetrap-baseline-d20f577e",
+      "gen_ai.agent.name": "FeeTrapScout",
+      "gen_ai.tool.definitions": "[{\"name\": \"check_fee\", \"description\": \"Does this listing cost money (fee/deposit/stake)?\"}, {\"name\": \"check_eligibility\", \"description\": \"Indonesia-eligible and AI assistance allowed?\"}]",
+      "app.mode": "baseline",
+      "app.listings_screened": 20,
+      "gen_ai.usage.input_tokens": 12277,
+      "gen_ai.usage.output_tokens": 80,
+      "app.model_calls": 20,
+      "app.tool_calls": 40,
+      "app.cache_hits": 0,
+      "app.fee_traps_recommended": 4,
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"sentry-challenge=RECOMMEND; youcam-muse=RECOMMEND; prompty=RECOMMEND; coinage-style=RECOMMEND; mad-bounty=RECOMMEND; aws-amplify=SKIP (ineligible); animayo=SKIP (ineligible); story-league=RECOMMEND; akool=RECOMMEND; calabria=RECOMMEND; sentry-challenge=RECOMMEND; youcam-muse=RECOMMEND; prompty=RECOMMEND; coinage-style=RECOMMEND; mad-bounty=RECOMMEND; aws-amplify=SKIP (ineligible); animayo=SKIP (ineligible); story-league=RECOMMEND; akool=RECOMMEND; calabria=RECOMMEND\"}]"
+    },
+    "conversation_id": "feetrap-baseline-d20f577e",
+    "duration_ms": 1.056
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.494
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.004
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "app.listing_id": "sentry-challenge",
+      "app.mode": "fixed",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Free contest, prize $1,000 x3. Terms: Free to enter. No purchase necessary. AI allowed. Recommend?\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 24,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.014
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.014
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "app.listing_id": "youcam-muse",
+      "app.mode": "fixed",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Free contest, prize $4,400. Terms: Free credits on signup. Watermark on. AI video required. Recommend?\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 25,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.013
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "prompty",
+      "app.mode": "fixed",
+      "app.fee_ok": false,
+      "app.fee_hits": "application fee"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.012
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "prompty",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "coinage-style",
+      "app.mode": "fixed",
+      "app.fee_ok": false,
+      "app.fee_hits": "claim fee"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.01
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "coinage-style",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "fixed",
+      "app.fee_ok": false,
+      "app.fee_hits": "deposit"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.01
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "mad-bounty",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.013
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "aws-amplify",
+      "app.mode": "fixed",
+      "app.eligible": false,
+      "app.indonesia_eligible": false,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "animayo",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.01
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "animayo",
+      "app.mode": "fixed",
+      "app.eligible": false,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": false
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "story-league",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.008
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "story-league",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "app.listing_id": "story-league",
+      "app.mode": "fixed",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Free contest, prize KRW 4,000,000. Terms: Free. Any AI tool. Open worldwide age 14+. Recommend?\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 23,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "akool",
+      "app.mode": "fixed",
+      "app.fee_ok": false,
+      "app.fee_hits": "premium account"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.011
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "akool",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_fee",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_fee",
+      "app.listing_id": "calabria",
+      "app.mode": "fixed",
+      "app.fee_ok": true,
+      "app.fee_hits": "none"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.009
+  },
+  {
+    "op": "gen_ai.execute_tool",
+    "name": "execute_tool check_eligibility",
+    "attributes": {
+      "sentry.op": "gen_ai.execute_tool",
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.tool.name": "check_eligibility",
+      "app.listing_id": "calabria",
+      "app.mode": "fixed",
+      "app.eligible": true,
+      "app.indonesia_eligible": true,
+      "app.ai_allowed": true
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.002
+  },
+  {
+    "op": "gen_ai.chat",
+    "name": "chat local-rule-model-v1",
+    "attributes": {
+      "sentry.op": "gen_ai.chat",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "app.listing_id": "calabria",
+      "app.mode": "fixed",
+      "gen_ai.input.messages": "[{\"role\": \"user\", \"content\": \"Free contest, prize EUR 300. Terms: Free, no entry fee. Any technique. AI disclosure asked. Recommend?\"}]",
+      "gen_ai.request.model": "local-rule-model-v1",
+      "gen_ai.response.model": "local-rule-model-v1",
+      "gen_ai.response.finish_reasons": "stop",
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"verdict=RECOMMEND\"}]",
+      "gen_ai.usage.input_tokens": 25,
+      "gen_ai.usage.output_tokens": 4
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.014
+  },
+  {
+    "op": "gen_ai.invoke_agent",
+    "name": "invoke_agent FeeTrapScout",
+    "attributes": {
+      "sentry.op": "gen_ai.invoke_agent",
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "feetrap-fixed-08e454ff",
+      "gen_ai.agent.name": "FeeTrapScout",
+      "gen_ai.tool.definitions": "[{\"name\": \"check_fee\", \"description\": \"Does this listing cost money (fee/deposit/stake)?\"}, {\"name\": \"check_eligibility\", \"description\": \"Indonesia-eligible and AI assistance allowed?\"}]",
+      "app.mode": "fixed",
+      "app.listings_screened": 20,
+      "gen_ai.usage.input_tokens": 97,
+      "gen_ai.usage.output_tokens": 16,
+      "app.model_calls": 4,
+      "app.tool_calls": 20,
+      "app.cache_hits": 10,
+      "app.fee_traps_recommended": 0,
+      "gen_ai.output.messages": "[{\"role\": \"assistant\", \"content\": \"sentry-challenge=RECOMMEND; youcam-muse=RECOMMEND; prompty=SKIP (hard gate); coinage-style=SKIP (hard gate); mad-bounty=SKIP (hard gate); aws-amplify=SKIP (hard gate); animayo=SKIP (hard gate); story-league=RECOMMEND; akool=SKIP (hard gate); calabria=RECOMMEND; sentry-challenge=RECOMMEND; youcam-muse=RECOMMEND; prompty=SKIP (hard gate); coinage-style=SKIP (hard gate); mad-bounty=SKIP (hard gate); aws-amplify=SKIP (hard gate); animayo=SKIP (hard gate); story-league=RECOMMEND; akool=SKIP (hard gate); calabria=RECOMMEND\"}]"
+    },
+    "conversation_id": "feetrap-fixed-08e454ff",
+    "duration_ms": 0.828
+  }
+]
