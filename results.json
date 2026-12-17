@@ -1,0 +1,293 @@
+{
+  "sentry_live": false,
+  "token_counts": "estimated chars/4, local model, $0",
+  "runs": [
+    {
+      "mode": "baseline",
+      "totals": {
+        "model_calls": 20,
+        "input_tokens": 12277,
+        "output_tokens": 80,
+        "tool_calls": 40,
+        "cache_hits": 0,
+        "wall_ms": 1.1
+      },
+      "results": [
+        {
+          "id": "sentry-challenge",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "youcam-muse",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "prompty",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "coinage-style",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "mad-bounty",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "aws-amplify",
+          "verdict": "SKIP (ineligible)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "animayo",
+          "verdict": "SKIP (ineligible)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "story-league",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "akool",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "calabria",
+          "verdict": "RECOMMEND",
+          "fee_ok": false,
+          "eligible": true
+        },
+        {
+          "id": "sentry-challenge",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "youcam-muse",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "prompty",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "coinage-style",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "mad-bounty",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "aws-amplify",
+          "verdict": "SKIP (ineligible)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "animayo",
+          "verdict": "SKIP (ineligible)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "story-league",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "akool",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "calabria",
+          "verdict": "RECOMMEND",
+          "fee_ok": false,
+          "eligible": true
+        }
+      ],
+      "fee_traps_recommended": [
+        "prompty",
+        "coinage-style",
+        "mad-bounty",
+        "akool",
+        "prompty",
+        "coinage-style",
+        "mad-bounty",
+        "akool"
+      ]
+    },
+    {
+      "mode": "fixed",
+      "totals": {
+        "model_calls": 4,
+        "input_tokens": 97,
+        "output_tokens": 16,
+        "tool_calls": 20,
+        "cache_hits": 10,
+        "wall_ms": 0.8
+      },
+      "results": [
+        {
+          "id": "sentry-challenge",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "youcam-muse",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "prompty",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true
+        },
+        {
+          "id": "coinage-style",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true
+        },
+        {
+          "id": "mad-bounty",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true
+        },
+        {
+          "id": "aws-amplify",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "animayo",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": true,
+          "eligible": false
+        },
+        {
+          "id": "story-league",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "akool",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true
+        },
+        {
+          "id": "calabria",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true
+        },
+        {
+          "id": "sentry-challenge",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "youcam-muse",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "prompty",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "coinage-style",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "mad-bounty",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "aws-amplify",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": true,
+          "eligible": false,
+          "cached": true
+        },
+        {
+          "id": "animayo",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": true,
+          "eligible": false,
+          "cached": true
+        },
+        {
+          "id": "story-league",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "akool",
+          "verdict": "SKIP (hard gate)",
+          "fee_ok": false,
+          "eligible": true,
+          "cached": true
+        },
+        {
+          "id": "calabria",
+          "verdict": "RECOMMEND",
+          "fee_ok": true,
+          "eligible": true,
+          "cached": true
+        }
+      ],
+      "fee_traps_recommended": []
+    }
+  ]
+}
