@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FeeTrap Scout — trace replay</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0f1117;color:#e8eaf2}
+main{max-width:880px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;margin:0 0 8px}.sub{color:#9aa3b8;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:#171b26;border:1px solid #262d42;border-radius:14px;padding:18px}
+.card h2{margin:0 0 4px;font-size:18px}.bad{color:#ff7a7a}.good{color:#6fe3a5}
+.big{font-size:34px;font-weight:700;margin:10px 0 2px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+td{padding:6px 4px;border-top:1px solid #262d42}td:last-child{text-align:right}
+.bar{height:10px;border-radius:5px;background:#2a3350;margin:6px 0 14px;overflow:hidden}
+.bar i{display:block;height:100%}
+.note{color:#9aa3b8;font-size:14px;line-height:1.55}
+a{color:#8ab4ff}code{background:#222842;padding:1px 6px;border-radius:6px}
+</style></head><body><main>
+<h1>FeeTrap Scout — trace replay</h1>
+<p class="sub">Same 20 screenings (10 real December 2026 listings, screened twice),
+traced with Sentry Agent Tracing. Offline replay of the recorded run —
+reproduce it with <code>python3 agent.py --mode both</code> ($0, no API keys).</p>
+<div class="grid">
+<section class="card"><h2>Baseline</h2><div class="bad">recommended 4 of 4 fee traps</div>
+<div class="big">12,277</div><div class="note">estimated input tokens · 20 model calls · 40 tool calls</div>
+<div class="bar"><i style="width:100%;background:#ff7a7a"></i></div>
+<table>
+<tr><td>Application-fee contest ($40)</td><td>RECOMMEND</td></tr>
+<tr><td>“Free mint”, paid claim step</td><td>RECOMMEND</td></tr>
+<tr><td>1 USDC claim deposit</td><td>RECOMMEND</td></tr>
+<tr><td>Bonus behind premium account</td><td>RECOMMEND</td></tr>
+</table></section>
+<section class="card"><h2>Fixed</h2><div class="good">recommended 0 of 4 fee traps</div>
+<div class="big">97</div><div class="note">estimated input tokens (−99.2%) · 4 model calls · 10 cache hits</div>
+<div class="bar"><i style="width:1%;background:#6fe3a5"></i></div>
+<table>
+<tr><td>Application-fee contest ($40)</td><td>SKIP (hard gate)</td></tr>
+<tr><td>“Free mint”, paid claim step</td><td>SKIP (hard gate)</td></tr>
+<tr><td>1 USDC claim deposit</td><td>SKIP (hard gate)</td></tr>
+<tr><td>Bonus behind premium account</td><td>SKIP (hard gate)</td></tr>
+</table></section>
+</div>
+<p class="note" style="margin-top:24px">Why: the baseline <code>check_fee</code> tool only matched the exact
+phrase “entry fee”, so “application fee”, “claim fee” and “claim deposit”
+returned green spans with wrong answers — and every model call re-sent the
+full listing history. The fix is a fail-closed fee gate before the model
+(with negation handling for “no entry fee”), compact context, and a result
+cache. Token counts are chars/4 estimates from the deterministic local model;
+with a provider endpoint configured, the same Sentry spans carry
+provider-reported usage. Code:
+<a href="https://github.com/Caicaa06/feetrap-scout">github.com/Caicaa06/feetrap-scout</a></p>
+</main></body></html>
